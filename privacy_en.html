@@ -38,12 +38,12 @@
 <header>
 <h1>Privacy Policy</h1>
 <p class="meta">4later</p>
-<p class="meta applies">Applies from: App 2026.11.25.333</p>
+<p class="meta applies">Applies from: Server 2026-12-05</p>
 <nav><strong>Privacy Policy</strong> <a href="terms_en.html">Terms and Conditions</a> <a href="licenses_en.html">Third-Party Licenses</a> <a href="imprint_en.html">Imprint</a> <a href="privacy_de.html">DE</a> <a href="versions.html">Earlier versions</a></nav>
 </header>
 <p class="doc-title">Privacy Policy of the App 4later</p>
 
-<p>Last updated: November 25, 2026 - Version 4.2</p>
+<p>Last updated: December 5, 2026 - Version 4.3</p>
 
 <h2>1. Data Controller</h2>
 
@@ -62,9 +62,11 @@
 
 <h2>2. Sign-in</h2>
 
-<p>2.1 The App requires sign-in with an Apple or Google account. We store your name and email address (with Apple, if you wish, only an address forwarded by Apple, Private Relay) for your account and for synchronization across your devices (performance of a contract, Art. 6(1)(b) GDPR). We do not process passwords. Without sign-in data the App cannot be used; all further information is voluntary.</p>
+<p>2.1 The App requires sign-in with an Apple or Google account. We store your name and email address (with Apple, if you wish, only an address forwarded by Apple, Private Relay) for your account and for synchronization across your devices (performance of a contract, Art. 6(1)(b) GDPR). We do not process passwords. Without sign-in data the App cannot be used, except for the introduction (onboarding) with its trial analysis (2.3); all further information is voluntary.</p>
 
 <p>2.2 Existing anonymous accounts from an earlier test phase remain usable and can be linked to an Apple or Google account at any time without losing content. For them we collect neither a name nor an email address. They cannot take out a subscription, share a topic or request an export. No new anonymous accounts have been created since July 30, 2026.</p>
+
+<p>2.3 Trial analysis (onboarding) before sign-in: In the introduction, before you sign in, you can have one document of your choice (a photo, a scan or a PDF file) analysed by the AI. For this the App sends only this one document to our server, which has it summarised by Google Gemini in the EU (section 7.1: no training, no permanent storage at Google). The result (title, summary, suggested topic) goes back to your device only. On our server we store neither the document nor the result. Our own logs name only the kind and size class of the document, the outcome of the check and its duration; Google Cloud's technical access logs keep, as for every call to our server, the IP address (the internet address of your connection) for 14 days. To prevent misuse and cost we limit the number of analyses per device, per network and per day. For this we store counters under a one-way check value computed with a secret key (HMAC) from the installation identifier (Firebase Installations ID, a random identifier of this installation of the App) and from the network of your IP address (for IPv6 only the network part, /64), never these themselves: the device counter until 30 days after the first analysis, the network and the day counter for two days. App Check (section 7.3) makes sure only the genuine App calls the analysis. If the analysis is not possible at that moment, the document is analysed only after sign-in. Until you sign in, the document stays on your device only; afterwards the App uploads it, with a reminder if you chose one, as the first entry of your account, where we process it like any attachment (section 7.1). A document not taken over after 7 days is no longer used by the App, which removes it as soon as a new document is chosen in the introduction or you sign in; signing out removes it at once. We also count per day, without any identifier, how often the steps of the introduction are shown. Legal basis: Art. 6(1)(b) GDPR (steps taken at your request prior to entering into a contract); for the counters Art. 6(1)(f) GDPR (protection against misuse and cost, improving the introduction). We base the access to the installation identifier on your device on Section 25(2) No. 2 TDDDG (strictly necessary for the service you asked for).</p>
 
 
 <h2>3. Storage Location and Security</h2>
@@ -92,20 +94,22 @@
 
 <p>So that a device does not appear several times in this list after the App is reinstalled, the App stores a random device key in the device's keychain (Keychain, the protected storage of iOS). It survives deletion of the App and never leaves the device. Only a device identifier derived from it (hash), different for every account, is sent to our servers. With it, the App merges older entries of the same device in your account into one entry (legitimate interest, Art. 6(1)(f) GDPR).</p>
 
-<p>The App stores the installation identifier and the device key on your device because the features you use strictly need them (Section 25(2) No. 2 TDDDG, the German Telecommunications Digital Services Data Protection Act).</p>
+<p>The App stores the installation identifier and the device key on your device because the features you use strictly need them (Section 25(2) No. 2 TDDDG, the German Telecommunications Digital Services Data Protection Act). Before a sign-in we do not store the installation identifier under an account, and for the trial analysis only as a check value computed with a secret key (2.3).</p>
 
 <p>Subscription: We store your plan, the end of the paid period, the product identifier, Apple's transaction identifier and a purchase identifier derived from your user ID. If several 4later accounts use the subscription of one Apple ID, we also store which accounts last used it and when, to enforce the number allowed per plan. With Apple's Family Sharing we do not learn who belongs to it (performance of a contract, Art. 6(1)(b) GDPR).</p>
 
-<p>Input source: For each entry we record how it was created (e.g. App, share or action extension, email or folder import, clipboard, a connected external AI assistant under section 7.2), to improve the input paths (legitimate interest, Art. 6(1)(f) GDPR).</p>
+<p>Input source: For each entry we record how it was created (e.g. App, share or action extension, email, folder or Evernote import, clipboard, a connected external AI assistant under section 7.2), to improve the input paths (legitimate interest, Art. 6(1)(f) GDPR).</p>
 
 <p>Diagnostic statistics: About internal scheduled maintenance runs we store statistics (number of entries processed, duration, errors) for up to 12 months, anonymized daily statistics permanently (legitimate interest, Art. 6(1)(f) GDPR).</p>
 
-<p>We do not use third-party analytics or tracking services, advertising IDs or fingerprinting. We do not collect your location, contacts from your address book or health data.</p>
+<p>Server access logs: For every call to our server, with or without sign-in, Google Cloud's technical access logs record the IP address, the time, the function called, the identifier of the calling program (user agent) and the outcome of the call. We use them only to find errors and to fend off misuse and attacks; they are deleted automatically after 14 days. Likewise, the logs of our server programs name your user ID and the IDs of the topics, entries and attachments concerned, for troubleshooting; they too are deleted after 14 days (legitimate interest, Art. 6(1)(f) GDPR).</p>
+
+<p>We do not use third-party analytics or tracking services, advertising IDs or fingerprinting. We do not collect your location, contacts from your address book or health data; location details contained in imported Evernote notes are taken over as described in section 6.8.</p>
 
 
 <h2>5. Storage Duration and Deletion</h2>
 
-<p>We store your content and account data as long as you have your account. If you delete your account in the App settings, we delete them. Only abuse reports, as long as they are needed (6.3), Mailgun delivery reports for up to 180 days (7.3) and a Dropbox access key until it is revoked (6.7) remain longer. In our database backups, deleted data remains for up to 98 days (point-in-time recovery 7 days), in the database access logs 30 days. Deleting only the App deletes no data. The App empties the trash after a period of your choice (1 day, 7 days, 30 days, 6 months, 1 year or never).</p>
+<p>We store your content and account data as long as you have your account. If you delete your account in the App settings, we delete them. Only abuse reports, as long as they are needed (6.3), Mailgun delivery reports for up to 180 days (7.3) and a Dropbox access key until it is revoked (6.7) remain longer. In our database backups, deleted data remains for up to 98 days (point-in-time recovery 7 days). Deleting only the App deletes no data. The App empties the trash after a period of your choice (1 day, 7 days, 30 days, 6 months, 1 year or never).</p>
 
 <p>Unused accounts: If an account is not used for 12 months, we delete it with all content, including its shared topics together with the entries of other members. Access through a connected AI assistant (connector), reading or writing, also counts as use. We announce this by email to the account's address about 30, 14 and 3 days in advance (for a hidden Apple address, to the address forwarded by Apple); signing in to the App once is enough to prevent it. Accounts without an email address, such as existing anonymous accounts, are not deleted this way. Accounts with an active subscription are exempt; after it expires, the 12 months begin at the earliest on the expiry date. We keep a copy for 1 year in non-public storage in the EU (Google Cloud Storage) to restore the account on request; after that we delete it. Legal basis: legitimate interest in not storing data longer than necessary (Art. 6(1)(f) in conjunction with Art. 5(1)(e) GDPR).</p>
 
@@ -138,6 +142,15 @@
 <p>- If you disconnect Dropbox or delete your account, we delete the connection data, with the account also the register, and revoke the access key at Dropbox. Until the revocation succeeds, for at most 30 days, we keep the key encrypted for that purpose only. You can also remove the access in Dropbox under "Connected apps".</p>
 
 <p>Imported files are processed like any attachment. Legal basis: Art. 6(1)(b) GDPR.</p>
+
+<p>6.8 Evernote import: Notes you have exported from Evernote yourself as an ENEX file (Evernote's export format) become entries in a topic of your choice, or in the topic "4later" for automatic sorting. The feature is part of the Premium plan. Evernote receives no data from us and we receive none from Evernote.</p>
+<p>- The App uploads the files to an area of our storage assigned only to your account (section 3). Our server first checks them without creating anything and shows you what will be taken over, simplified or not taken over; only your start creates the entries. We delete the files as soon as the import ends, when you cancel it, and at the latest after 7 days without progress.</p>
+<p>- We take over title, creation time, text and formatting, attachments with file names and origin link, tags, notebook name, source links, tasks and reminders (as a reminder or done), pinned notes (as a flag), camera details of photos and location details (coordinates and place name) where they are in the notes; we do not determine any location.</p>
+<p>- The AI analysis (section 7.1) of the imported entries is held at first; it runs only once you release it, for all imported entries or one by one.</p>
+<p>- Against duplicate imports we keep, per account, a register with one SHA-256 hash per note (from creation time, title, content, attachments, tags and attributes of the note) and the resulting entry with its topic and import run; titles and contents are not in it. For each import we store a record with file names and sizes, counts, target topic, language, time zone and times, and a log of the notes not taken over unchanged (title, result, reason) so that you can read it on every device. Register, record and log remain until your account is deleted, also when you delete entries.</p>
+<p>- When the import ends, you receive a push notification with the number of notes taken over.</p>
+
+<p>Imported notes and files are processed like any entry and attachment. Legal basis: Art. 6(1)(b) GDPR.</p>
 
 
 <h2>7. AI Features, Connector and Recipients</h2>
@@ -180,7 +193,7 @@
 
 <p>Personal data is processed on the basis of Art. 6(1) GDPR:</p>
 <p>(a) consent (e.g. access to your calendar, which you allow in iOS, for syncing reminders on your device)</p>
-<p>(b) performance of a contract (e.g. provision of App features, synchronization, email import, folder import)</p>
+<p>(b) performance of a contract (e.g. provision of App features, synchronization, email import, folder import, Evernote import)</p>
 <p>(f) legitimate interest (e.g. ensuring technical functionality, AI content analysis, abuse prevention)</p>
 
 
@@ -198,12 +211,15 @@
 <p>- EU multi-region: Data is stored mirrored at several locations within the EU and does not leave the EU.</p>
 <p>- EU-US Data Privacy Framework: An arrangement between the EU and the USA; US companies certified under it are considered sufficiently safe for personal data.</p>
 <p>- Hash (SHA-256): A check value computed from content, from which the content cannot be recovered; it serves for recognition.</p>
+<p>- HMAC: A hash computed with an additional secret key; without that key one cannot even check which identifier it belongs to.</p>
+<p>- IP address: The internet address under which your device can be reached at the moment; it usually belongs to the connection (Wi-Fi, mobile network), not to the device.</p>
 <p>- OAuth 2.1: A standard with which you give a program access to your data without revealing your password to it; the access can be revoked at any time.</p>
 <p>- Push notification: A message from the App on your device, delivered via Apple or Google, even when the App is not open.</p>
 <p>- Standard contractual clauses: Contract texts set by the EU Commission with which a recipient outside the EU commits to equivalent data protection.</p>
 <p>- Text recognition (OCR, optical character recognition): a method that reads the text in an image, such as a scanned page, as characters so that it can be searched and copied.</p>
 <p>- TLS, AES-256: TLS encrypts data on the way between App and server, AES-256 encrypts it while stored.</p>
 <p>- Token (access token): A time-limited digital key with which a program accesses data within an authorization.</p>
+<p>- User agent: An identifier a program sends with every call to a server, such as the program's name and version and the operating system.</p>
 <p>- Widget: A small window of the App on the Home Screen or Lock Screen.</p>
 <footer>
 <p>This page is generated from the version shipped in the app and is identical to it. Questions to <a href="mailto:support@4laterapp.com">support@4laterapp.com</a>.</p>

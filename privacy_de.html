@@ -38,12 +38,12 @@
 <header>
 <h1>Datenschutzerklärung</h1>
 <p class="meta">4later</p>
-<p class="meta applies">Gilt ab: App 2026.11.25.333</p>
+<p class="meta applies">Gilt ab: Server 2026-12-05</p>
 <nav><strong>Datenschutzerklärung</strong> <a href="terms_de.html">Allgemeine Geschäftsbedingungen</a> <a href="licenses_de.html">Drittanbieter-Lizenzen</a> <a href="imprint_de.html">Impressum</a> <a href="privacy_en.html">EN</a> <a href="versions.html">Frühere Fassungen</a></nav>
 </header>
 <p class="doc-title">Datenschutzerklärung der App 4later</p>
 
-<p>Stand: 25. November 2026 - Version 4.2</p>
+<p>Stand: 5. Dezember 2026 - Version 4.3</p>
 
 <h2>1. Verantwortlicher</h2>
 
@@ -62,9 +62,11 @@
 
 <h2>2. Anmeldung</h2>
 
-<p>2.1 Die App setzt eine Anmeldung mit einem Apple- oder Google-Account voraus. Wir speichern dabei Ihren Namen und Ihre E-Mail-Adresse (bei Apple auf Wunsch nur eine weitergeleitete Adresse, Private Relay) für Ihr Konto und die Synchronisation über Ihre Geräte (Vertragsdurchführung, Art. 6 Abs. 1 lit. b DSGVO). Passwörter verarbeiten wir nicht. Ohne Anmeldedaten kann die App nicht genutzt werden; alle weiteren Angaben sind freiwillig.</p>
+<p>2.1 Die App setzt eine Anmeldung mit einem Apple- oder Google-Account voraus. Wir speichern dabei Ihren Namen und Ihre E-Mail-Adresse (bei Apple auf Wunsch nur eine weitergeleitete Adresse, Private Relay) für Ihr Konto und die Synchronisation über Ihre Geräte (Vertragsdurchführung, Art. 6 Abs. 1 lit. b DSGVO). Passwörter verarbeiten wir nicht. Ohne Anmeldedaten kann die App nicht genutzt werden, mit Ausnahme der Einführung (Onboarding) mit der Probeanalyse (2.3); alle weiteren Angaben sind freiwillig.</p>
 
 <p>2.2 Anonyme Bestandskonten aus einer früheren Testphase bleiben nutzbar und lassen sich jederzeit mit einem Apple- oder Google-Account verknüpfen, ohne dass Inhalte verloren gehen. Für sie erheben wir weder Namen noch E-Mail-Adresse. Mit ihnen lässt sich kein Abonnement abschließen, kein Thema teilen und kein Export anfordern. Neue anonyme Konten gibt es seit dem 30. Juli 2026 nicht mehr.</p>
+
+<p>2.3 Probeanalyse (Onboarding) vor der Anmeldung: In der Einführung können Sie vor der Anmeldung ein Dokument Ihrer Wahl (ein Foto, einen Scan oder eine PDF-Datei) von der KI analysieren lassen. Die App sendet dafür nur dieses eine Dokument an unseren Server, der es von Google Gemini in der EU zusammenfassen lässt (Abschnitt 7.1: kein Training, keine dauerhafte Speicherung bei Google). Das Ergebnis (Titel, Zusammenfassung, Themenvorschlag) geht nur an Ihr Gerät zurück. Auf unserem Server speichern wir weder das Dokument noch das Ergebnis. Unsere eigenen Protokolle nennen nur Art und Größenklasse des Dokuments, das Ergebnis der Prüfung und die Dauer; die technischen Zugriffsprotokolle von Google Cloud halten, wie bei jedem Aufruf unseres Servers, die IP-Adresse (die Internet-Adresse Ihres Anschlusses) 14 Tage fest. Gegen Missbrauch und Kosten begrenzen wir die Zahl der Analysen je Gerät, je Netzwerk und je Tag. Dafür speichern wir Zähler unter einem nicht umkehrbaren Prüfwert mit geheimem Schlüssel (HMAC) der Installations-Kennung (Firebase Installations ID, eine zufällige Kennung dieser App-Installation) und des Netzwerks Ihrer IP-Adresse (bei IPv6 nur der Netzanteil, /64), nie diese selbst: den Gerätezähler bis 30 Tage nach der ersten Analyse, den Netzwerk- und den Tageszähler zwei Tage. App Check (Abschnitt 7.3) stellt sicher, dass nur die echte App die Analyse aufruft. Ist die Analyse gerade nicht möglich, wird das Dokument erst nach der Anmeldung analysiert. Bis zur Anmeldung bleibt das Dokument nur auf Ihrem Gerät; danach lädt die App es, mit einer Erinnerung, falls Sie eine gewählt haben, als ersten Eintrag in Ihr Konto, wo wir es wie jeden Anhang verarbeiten (Abschnitt 7.1). Ein Dokument, das nach 7 Tagen nicht übernommen wurde, verwendet die App nicht mehr und entfernt es, sobald in der Einführung ein neues Dokument gewählt wird oder Sie sich anmelden; beim Abmelden entfernt sie es sofort. Außerdem zählen wir je Tag ohne jede Kennung, wie oft die Schritte der Einführung angezeigt werden. Rechtsgrundlage: Art. 6 Abs. 1 lit. b DSGVO (Maßnahmen auf Ihre Anfrage vor Vertragsschluss); für die Zähler Art. 6 Abs. 1 lit. f DSGVO (Schutz vor Missbrauch und Kosten, Verbesserung der Einführung). Den Zugriff auf die Installations-Kennung auf Ihrem Gerät stützen wir auf § 25 Abs. 2 Nr. 2 TDDDG (unbedingt erforderlich für den von Ihnen gewünschten Dienst).</p>
 
 
 <h2>3. Speicherort und Sicherheit</h2>
@@ -92,20 +94,22 @@
 
 <p>Damit ein Gerät nach einer Neuinstallation der App nicht mehrfach in dieser Liste erscheint, speichert die App einen zufälligen Geräteschlüssel im Schlüsselbund des Geräts (Keychain, der geschützte Speicher von iOS). Er bleibt beim Löschen der App erhalten und verlässt das Gerät nie. An unsere Server geht nur eine daraus berechnete Geräte-Kennung (Hash), die für jedes Konto anders ist. Ältere Einträge desselben Geräts in Ihrem Konto führt die App damit zu einem Eintrag zusammen (berechtigtes Interesse, Art. 6 Abs. 1 lit. f DSGVO).</p>
 
-<p>Installations-Kennung und Geräteschlüssel speichert die App auf Ihrem Gerät, weil die von Ihnen genutzten Funktionen sie unbedingt brauchen (§ 25 Abs. 2 Nr. 2 TDDDG, das Telekommunikation-Digitale-Dienste-Datenschutz-Gesetz).</p>
+<p>Installations-Kennung und Geräteschlüssel speichert die App auf Ihrem Gerät, weil die von Ihnen genutzten Funktionen sie unbedingt brauchen (§ 25 Abs. 2 Nr. 2 TDDDG, das Telekommunikation-Digitale-Dienste-Datenschutz-Gesetz). Vor einer Anmeldung speichern wir die Installations-Kennung nicht unter einem Konto, für die Probeanalyse nur als Prüfwert mit geheimem Schlüssel (2.3).</p>
 
 <p>Abonnement: Wir speichern Ihren Plan, das Ende des bezahlten Zeitraums, die Produkt-Kennung, die Transaktions-Kennung von Apple und eine aus Ihrer Nutzerkennung abgeleitete Kauf-Kennung. Nutzen mehrere 4later-Konten das Abonnement einer Apple-ID, speichern wir auch, welche Konten es wann zuletzt nutzten, um die zulässige Zahl je Plan durchzusetzen. Bei Apples Familienfreigabe erfahren wir nicht, wer dazugehört (Vertragsdurchführung, Art. 6 Abs. 1 lit. b DSGVO).</p>
 
-<p>Eingabequelle: Je Eintrag halten wir fest, auf welchem Weg er entstand (z. B. App, Teilen- oder Aktion-Erweiterung, E-Mail- oder Ordner-Import, Zwischenablage, ein verbundener externer KI-Assistent nach Abschnitt 7.2), um die Eingabewege zu verbessern (berechtigtes Interesse, Art. 6 Abs. 1 lit. f DSGVO).</p>
+<p>Eingabequelle: Je Eintrag halten wir fest, auf welchem Weg er entstand (z. B. App, Teilen- oder Aktion-Erweiterung, E-Mail-, Ordner- oder Evernote-Import, Zwischenablage, ein verbundener externer KI-Assistent nach Abschnitt 7.2), um die Eingabewege zu verbessern (berechtigtes Interesse, Art. 6 Abs. 1 lit. f DSGVO).</p>
 
 <p>Diagnose-Statistiken: Über interne, zeitgesteuerte Wartungsläufe speichern wir Statistiken (Zahl der bearbeiteten Einträge, Dauer, Fehler) bis zu 12 Monate, anonymisierte Tagesstatistiken dauerhaft (berechtigtes Interesse, Art. 6 Abs. 1 lit. f DSGVO).</p>
 
-<p>Analyse- und Tracking-Dienste Dritter, Werbe-IDs und Fingerprinting nutzen wir nicht. Ihren Standort, Kontakte aus Ihrem Adressbuch und Gesundheitsdaten erheben wir nicht.</p>
+<p>Server-Zugriffsprotokolle: Bei jedem Aufruf unseres Servers, mit oder ohne Anmeldung, halten die technischen Zugriffsprotokolle von Google Cloud die IP-Adresse, den Zeitpunkt, die aufgerufene Funktion, die Kennung des aufrufenden Programms (User-Agent) und das Ergebnis des Aufrufs fest. Wir nutzen sie nur zur Fehlersuche und zur Abwehr von Missbrauch und Angriffen; nach 14 Tagen werden sie automatisch gelöscht. Ebenso nennen die Protokolle unserer Server-Programme zur Fehlersuche Ihre Nutzerkennung und die Kennungen betroffener Themen, Einträge und Anhänge; auch sie werden nach 14 Tagen gelöscht (berechtigtes Interesse, Art. 6 Abs. 1 lit. f DSGVO).</p>
+
+<p>Analyse- und Tracking-Dienste Dritter, Werbe-IDs und Fingerprinting nutzen wir nicht. Ihren Standort, Kontakte aus Ihrem Adressbuch und Gesundheitsdaten erheben wir nicht; Ortsangaben, die in importierten Evernote-Notizen stehen, übernehmen wir nach Abschnitt 6.8.</p>
 
 
 <h2>5. Speicherdauer und Löschung</h2>
 
-<p>Ihre Inhalte und Kontodaten speichern wir, solange Sie Ihr Konto haben. Löschen Sie Ihr Konto in den App-Einstellungen, löschen wir sie. Länger bleiben nur Missbrauchsmeldungen, solange sie nötig sind (6.3), Zustellmeldungen von Mailgun bis zu 180 Tage (7.3) und ein Dropbox-Zugangsschlüssel bis zu seinem Widerruf (6.7). In unseren Sicherungen der Datenbank bleiben gelöschte Daten bis zu 98 Tage erhalten (die Wiederherstellung auf einen beliebigen Zeitpunkt 7 Tage), in den Zugriffsprotokollen der Datenbank 30 Tage. Das Löschen nur der App löscht keine Daten. Den Papierkorb leert die App nach einer Frist Ihrer Wahl (1 Tag, 7 Tage, 30 Tage, 6 Monate, 1 Jahr oder nie).</p>
+<p>Ihre Inhalte und Kontodaten speichern wir, solange Sie Ihr Konto haben. Löschen Sie Ihr Konto in den App-Einstellungen, löschen wir sie. Länger bleiben nur Missbrauchsmeldungen, solange sie nötig sind (6.3), Zustellmeldungen von Mailgun bis zu 180 Tage (7.3) und ein Dropbox-Zugangsschlüssel bis zu seinem Widerruf (6.7). In unseren Sicherungen der Datenbank bleiben gelöschte Daten bis zu 98 Tage erhalten (die Wiederherstellung auf einen beliebigen Zeitpunkt 7 Tage). Das Löschen nur der App löscht keine Daten. Den Papierkorb leert die App nach einer Frist Ihrer Wahl (1 Tag, 7 Tage, 30 Tage, 6 Monate, 1 Jahr oder nie).</p>
 
 <p>Nicht genutzte Konten: Wird ein Konto 12 Monate lang nicht genutzt, löschen wir es mit allen Inhalten, auch mit seinen geteilten Themen samt den Einträgen anderer Mitglieder. Als Nutzung zählt auch der Zugriff über einen verbundenen KI-Assistenten (Konnektor), lesend oder schreibend. Etwa 30, 14 und 3 Tage vorher kündigen wir das per E-Mail an die Adresse des Kontos an (bei verborgener Apple-Adresse an die von Apple weitergeleitete); eine Anmeldung in der App genügt, um es abzuwenden. Konten ohne E-Mail-Adresse, etwa anonyme Bestandskonten, löschen wir auf diesem Weg nicht. Konten mit laufendem Abonnement sind ausgenommen; nach dessen Ablauf beginnen die 12 Monate frühestens mit dem Ablaufdatum. Eine Kopie bewahren wir 1 Jahr in einem nicht öffentlichen Speicher in der EU (Google Cloud Storage) auf, um das Konto auf Anfrage wiederherzustellen; danach löschen wir sie. Rechtsgrundlage: berechtigtes Interesse, keine Daten länger als nötig zu speichern (Art. 6 Abs. 1 lit. f in Verbindung mit Art. 5 Abs. 1 lit. e DSGVO).</p>
 
@@ -138,6 +142,15 @@
 <p>- Trennen Sie Dropbox oder löschen Sie Ihr Konto, löschen wir die Verbindungsdaten, mit dem Konto auch das Verzeichnis, und widerrufen den Zugangsschlüssel bei Dropbox. Bis der Widerruf gelingt, höchstens 30 Tage, bewahren wir den Schlüssel verschlüsselt nur dafür auf. Den Zugriff können Sie auch in Dropbox unter „Verbundene Apps“ entfernen.</p>
 
 <p>Importierte Dateien werden wie jeder Anhang verarbeitet. Rechtsgrundlage: Art. 6 Abs. 1 lit. b DSGVO.</p>
+
+<p>6.8 Evernote-Import: Notizen, die Sie selbst aus Evernote als ENEX-Datei (das Exportformat von Evernote) exportiert haben, werden zu Einträgen in einem Thema Ihrer Wahl oder im Thema „4later“ zum automatischen Einsortieren. Die Funktion gehört zum Premium-Plan. Evernote erhält von uns keine Daten und wir keine von Evernote.</p>
+<p>- Die App lädt die Dateien in einen nur Ihrem Konto zugeordneten Bereich unseres Speichers (Abschnitt 3). Unser Server prüft sie zuerst, ohne etwas anzulegen, und zeigt Ihnen, was übernommen, vereinfacht oder nicht übernommen wird; erst Ihr Start legt die Einträge an. Die Dateien löschen wir, sobald der Import endet, wenn Sie ihn abbrechen, und spätestens nach 7 Tagen ohne Fortschritt.</p>
+<p>- Übernommen werden Titel, Erstellzeit, Text und Formatierung, Anhänge mit Dateinamen und Herkunfts-Link, Schlagwörter, Name des Notizbuchs, Quell-Links, Aufgaben und Erinnerungen (als Erinnerung oder erledigt), angeheftete Notizen (als Markierung), Kameraangaben von Fotos und Ortsangaben (Koordinaten und Ortsname), soweit sie in den Notizen stehen; wir ermitteln keinen Standort.</p>
+<p>- Die KI-Analyse (Abschnitt 7.1) der importierten Einträge ist zunächst angehalten; sie läuft erst, wenn Sie sie freigeben, für alle importierten Einträge oder einzeln.</p>
+<p>- Gegen doppelte Importe führen wir je Konto ein Verzeichnis mit einem SHA-256-Hash je Notiz (aus Erstellzeit, Titel, Inhalt, Anhängen, Schlagwörtern und Merkmalen der Notiz) und dem entstandenen Eintrag samt Thema und Import-Lauf; Titel und Inhalte stehen nicht darin. Zu jedem Import speichern wir einen Verlauf mit Dateinamen und -größen, Zählern, Zielthema, Sprache, Zeitzone und Zeitpunkten sowie ein Protokoll der Notizen, die nicht unverändert übernommen wurden (Titel, Ergebnis, Grund), damit Sie es auf jedem Gerät nachlesen können. Verzeichnis, Verlauf und Protokoll bleiben bis zur Löschung Ihres Kontos bestehen, auch wenn Sie Einträge löschen.</p>
+<p>- Endet der Import, erhalten Sie eine Push-Benachrichtigung mit der Zahl der übernommenen Notizen.</p>
+
+<p>Importierte Notizen und Dateien werden wie jeder Eintrag und Anhang verarbeitet. Rechtsgrundlage: Art. 6 Abs. 1 lit. b DSGVO.</p>
 
 
 <h2>7. KI-Funktionen, Konnektor und Empfänger</h2>
@@ -180,7 +193,7 @@
 
 <p>Die Verarbeitung personenbezogener Daten erfolgt auf Grundlage von Art. 6 Abs. 1 DSGVO:</p>
 <p>(a) Einwilligung (z. B. der Zugriff auf Ihren Kalender, den Sie in iOS erlauben, für den Abgleich von Erinnerungen auf Ihrem Gerät)</p>
-<p>(b) Vertragserfüllung (z. B. Bereitstellung der App-Funktionen, Synchronisation, E-Mail-Import, Ordner-Import)</p>
+<p>(b) Vertragserfüllung (z. B. Bereitstellung der App-Funktionen, Synchronisation, E-Mail-Import, Ordner-Import, Evernote-Import)</p>
 <p>(f) berechtigtes Interesse (z. B. Sicherstellung der technischen Funktionsfähigkeit, KI-Inhaltsanalyse, Missbrauchsprävention)</p>
 
 
@@ -197,6 +210,8 @@
 <p>- EU-Multi-Region: Daten werden an mehreren Standorten innerhalb der EU gespiegelt gespeichert und verlassen die EU dabei nicht.</p>
 <p>- EU-US Data Privacy Framework: Ein Abkommen zwischen der EU und den USA; US-Unternehmen, die sich darunter zertifizieren, gelten als ausreichend sicher für personenbezogene Daten.</p>
 <p>- Hash (SHA-256): Ein aus einem Inhalt berechneter Prüfwert, aus dem sich der Inhalt nicht zurückgewinnen lässt; er dient zum Wiedererkennen.</p>
+<p>- HMAC: Ein Hash, der zusätzlich mit einem geheimen Schlüssel berechnet wird; ohne diesen Schlüssel lässt sich nicht einmal prüfen, zu welcher Kennung er gehört.</p>
+<p>- IP-Adresse: Die Internet-Adresse, unter der Ihr Gerät gerade im Netz erreichbar ist; sie gehört meist zum Anschluss (WLAN, Mobilfunk), nicht zum Gerät.</p>
 <p>- KI-Assistent: Ein Programm, das Sprache versteht und erzeugt. Der KI-Assistent der App ist der Chat (Abschnitt 7.1); ein verbundener externer Assistent ist ein solches Programm eines anderen Anbieters (Abschnitt 7.2).</p>
 <p>- OAuth 2.1: Ein Standard, mit dem Sie einem Programm Zugang zu Ihren Daten geben, ohne ihm Ihr Passwort zu verraten; der Zugang lässt sich jederzeit widerrufen.</p>
 <p>- Push-Benachrichtigung: Eine Mitteilung der App auf Ihrem Gerät, zugestellt über Apple oder Google, auch wenn die App nicht geöffnet ist.</p>
@@ -204,6 +219,7 @@
 <p>- Texterkennung (OCR, Optical Character Recognition): Verfahren, das Text in einem Bild, etwa einer gescannten Seite, als Zeichen erkennt, damit er durchsucht und kopiert werden kann.</p>
 <p>- TLS, AES-256: TLS verschlüsselt Daten auf dem Weg zwischen App und Server, AES-256 verschlüsselt sie, während sie gespeichert sind.</p>
 <p>- Token (Zugriffstoken): Ein zeitlich begrenzter digitaler Schlüssel, mit dem ein Programm im Rahmen einer Freigabe auf Daten zugreift.</p>
+<p>- User-Agent: Eine Kennung, die ein Programm bei jedem Aufruf eines Servers mitschickt, etwa Name und Version des Programms und das Betriebssystem.</p>
 <p>- Widget: Ein kleines Fenster der App auf dem Home- oder Sperrbildschirm.</p>
 <footer>
 <p>Diese Seite wird aus der App-Fassung erzeugt und ist mit ihr identisch. Fragen an <a href="mailto:support@4laterapp.com">support@4laterapp.com</a>.</p>
